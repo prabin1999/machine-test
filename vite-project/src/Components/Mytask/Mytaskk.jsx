@@ -19,7 +19,6 @@ const Mytaskk = () => {
   return (
     <div className="container">
       <h2 className="text-center mytask mt-5">My Task</h2>
-
       <div className="form-action text-center mb-3">
         <input
           type="text"
@@ -31,7 +30,6 @@ const Mytaskk = () => {
           Add
         </button>
       </div>
-
       <ul className="list-group">
         {tasks.map((task, index) => (
           <li
